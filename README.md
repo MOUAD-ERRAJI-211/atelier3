@@ -4,6 +4,7 @@ Systèmes parallèles et distribués (Prof. Abdelali Saidi), Master Data et IA, 
 
 - **Binôme :** Mouad Erraji, Abdelaziz Lahder
 - **Rapport de la partie 1 :** [`rapport/ATELIER3_PARTIE1_ERRAJI.pdf`](rapport/ATELIER3_PARTIE1_ERRAJI.pdf)
+- **Rapport complet (parties 1 et 2, Q1-Q19, QF1-QF6) :** [`rapport/ATELIER3_ERRAJI_LAHDER.pdf`](rapport/ATELIER3_ERRAJI_LAHDER.pdf)
 
 L'atelier est partagé en deux moitiés : Mouad a réalisé la **partie 1** (déjà dans ce dépôt) ;
 Abdelaziz réalise la **partie 2** et ajoute sa section au rapport.
